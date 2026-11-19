@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:metadata="http://search.cnbc.com/rss/2.0/modules/siteContentMetadata" version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <atom:link rel="self" type="application/rss+xml" href="https://www.cnbc.com/id/100003114/device/rss/rss.html"/>
+    <language>en-us</language>
+    <ttl>60</ttl>
+    <title>US Top News and Analysis</title>
+    <feed_asset>
+      <id>100003114</id>
+      <type>franchise</type>
+      <subtype>section</subtype>
+      <seo>https://www.cnbc.com/us-top-news-and-analysis/</seo>
+    </feed_asset>
+    <lastBuildDate>Sat, 19 Dec 2026 11:11 GMT</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 11:11 GMT</pubDate>
+    <link>https://www.cnbc.com/us-top-news-and-analysis/</link>
+    <description><![CDATA[CNBC is the world leader in business news and real-time financial market coverage. Find fast, actionable information.]]></description>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html</link>
+      <guid isPermaLink="false">108575009</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108575009</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Anthropic soars 12% to close above $2 trillion market cap for the first time</title>
+      <description><![CDATA[Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.]]></description>
+      <pubDate>Fri, 18 Dec 2026 22:13:40 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html</link>
+      <guid isPermaLink="false">108574501</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108574501</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Countries are racing to build small nuclear reactors. They disagree on who should pay</title>
+      <description><![CDATA[Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.]]></description>
+      <pubDate>Sat, 19 Dec 2026 06:00:01 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html</link>
+      <guid isPermaLink="false">108574110</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108574110</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI</title>
+      <description><![CDATA[Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.]]></description>
+      <pubDate>Sat, 19 Dec 2026 09:46:52 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html</link>
+      <guid isPermaLink="false">108575072</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108575072</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid</title>
+      <description><![CDATA[Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.]]></description>
+      <pubDate>Sat, 19 Dec 2026 04:28:46 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html</link>
+      <guid isPermaLink="false">108574611</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108574611</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry</title>
+      <pubDate>Fri, 18 Dec 2026 15:15:23 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html</link>
+      <guid isPermaLink="false">108574643</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108574643</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Prediction market odds of Lutnick leaving Commerce fall after Senate hearing</title>
+      <description><![CDATA[Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.]]></description>
+      <pubDate>Fri, 18 Dec 2026 22:43:03 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html</link>
+      <guid isPermaLink="false">108571383</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108571383</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet</title>
+      <description><![CDATA[After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?]]></description>
+      <pubDate>Fri, 18 Dec 2026 21:26:06 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html</link>
+      <guid isPermaLink="false">108562586</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108562586</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Airlines bet on the rich like never before to fuel profits for years to come</title>
+      <description><![CDATA[Airlines including United and Delta say premium travel is the key to steady profits in the future.]]></description>
+      <pubDate>Fri, 18 Dec 2026 15:21:21 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html</link>
+      <guid isPermaLink="false">108574764</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108574764</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing</title>
+      <description><![CDATA[The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.]]></description>
+      <pubDate>Fri, 18 Dec 2026 21:38:05 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html</link>
+      <guid isPermaLink="false">108573354</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108573354</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?</title>
+      <description><![CDATA[The central bank's famous "dot plot" faces an uncertain future.]]></description>
+      <pubDate>Fri, 18 Dec 2026 17:11:02 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html</link>
+      <guid isPermaLink="false">108574762</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108574762</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning</title>
+      <description><![CDATA[The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.]]></description>
+      <pubDate>Fri, 18 Dec 2026 19:58:58 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html</link>
+      <guid isPermaLink="false">108574826</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108574826</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Amazon signs deal with rival Zipline to boost drone deliveries</title>
+      <description><![CDATA[Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.]]></description>
+      <pubDate>Fri, 18 Dec 2026 19:25:48 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html</link>
+      <guid isPermaLink="false">108574838</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108574838</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain</title>
+      <description><![CDATA[Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.]]></description>
+      <pubDate>Fri, 18 Dec 2026 19:31:31 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html</link>
+      <guid isPermaLink="false">108565750</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108565750</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Jim Cramer’s guide to investing: two lessons every investor should learn</title>
+      <description><![CDATA[CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.]]></description>
+      <pubDate>Fri, 18 Dec 2026 23:14:06 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html</link>
+      <guid isPermaLink="false">108573474</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108573474</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Micron offers year-end reassurance on AI buildout. But skepticism remains</title>
+      <description><![CDATA[Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.]]></description>
+      <pubDate>Fri, 18 Dec 2026 21:27:34 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html</link>
+      <guid isPermaLink="false">108574601</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108574601</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend</title>
+      <description><![CDATA[Disney's and Marvel's "Avengers: Doomsday" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.]]></description>
+      <pubDate>Fri, 18 Dec 2026 17:50:23 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html</link>
+      <guid isPermaLink="false">108574729</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108574729</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Lawsuit seeks to undo Trump name change of Lake Ontario to &apos;Lake America&apos; </title>
+      <description><![CDATA[The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.]]></description>
+      <pubDate>Fri, 18 Dec 2026 21:47:27 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html</link>
+      <guid isPermaLink="false">108574558</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108574558</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>New York Fed President Williams says AI-driven inflation likely will require higher interest rates</title>
+      <description><![CDATA[Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.]]></description>
+      <pubDate>Fri, 18 Dec 2026 19:54:20 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html</link>
+      <guid isPermaLink="false">108574126</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108574126</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Google launches Gemini Helium AI model that can cut coding costs</title>
+      <description><![CDATA[Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.]]></description>
+      <pubDate>Fri, 18 Dec 2026 19:20:57 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html</link>
+      <guid isPermaLink="false">108574132</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108574132</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction</title>
+      <description><![CDATA[Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.]]></description>
+      <pubDate>Fri, 18 Dec 2026 10:34:01 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html</link>
+      <guid isPermaLink="false">108572892</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108572892</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Nvidia is making AI cloud providers police their customers’ customers, documents show</title>
+      <description><![CDATA[Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.]]></description>
+      <pubDate>Fri, 18 Dec 2026 13:49:13 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html</link>
+      <guid isPermaLink="false">108573426</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108573426</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Congress passes bill to fix retirement rules, enhance taxpayer protections. Here&apos;s what to know</title>
+      <description><![CDATA[Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.]]></description>
+      <pubDate>Fri, 18 Dec 2026 15:08:54 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html</link>
+      <guid isPermaLink="false">108572043</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108572043</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Nike misses earnings and revenue estimates as sales drop in all key markets</title>
+      <description><![CDATA[Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.]]></description>
+      <pubDate>Thu, 17 Dec 2026 22:15:31 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html</link>
+      <guid isPermaLink="false">108571279</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108571279</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Family offices butt heads as they try to boost headcount</title>
+      <description><![CDATA[As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.]]></description>
+      <pubDate>Fri, 18 Dec 2026 15:54:28 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html</link>
+      <guid isPermaLink="false">108573070</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108573070</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Anthropic is set to join the Nasdaq-100. The shares should be in demand</title>
+      <description><![CDATA[Shares could pop despite expiring lock-ups and hedge fund dumping.]]></description>
+      <pubDate>Fri, 18 Dec 2026 15:00:53 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html</link>
+      <guid isPermaLink="false">108569188</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108569188</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>CD sales are surging — here&apos;s why Gen Z are driving a physical music revival</title>
+      <description><![CDATA["Gen Z have a greater mistrust of the streaming services," Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.]]></description>
+      <pubDate>Fri, 18 Dec 2026 11:51:24 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html</link>
+      <guid isPermaLink="false">108574138</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108574138</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz</title>
+      <description><![CDATA[Iran's Revolutionary Guards Navy on Wednesday declared a "new phase" of management of the strategically vital Strait of Hormuz.]]></description>
+      <pubDate>Fri, 18 Dec 2026 20:06:55 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html</link>
+      <guid isPermaLink="false">108574694</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108574694</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>We&apos;re buying again in a market still oversold even after Thursday&apos;s incredible rally</title>
+      <description><![CDATA[We first started putting money to work when the market tipped into oversold on Tuesday.]]></description>
+      <pubDate>Fri, 18 Dec 2026 16:59:15 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html</link>
+      <guid isPermaLink="false">108573766</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108573766</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound</title>
+      <description><![CDATA[Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.]]></description>
+      <pubDate>Fri, 18 Dec 2026 15:57:44 GMT</pubDate>
+    </item>
+    <item>
+      <link>https://www.cnbc.com/2026/12/18/copper-price-forecast.html</link>
+      <guid isPermaLink="false">108572261</guid>
+      <metadata:type>cnbcnewsstory</metadata:type>
+      <metadata:id>108572261</metadata:id>
+      <metadata:sponsored>false</metadata:sponsored>
+      <title>Copper price forecast for 2027: Can the metals market&apos;s fading AI trade rally?</title>
+      <description><![CDATA[Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.]]></description>
+      <pubDate>Fri, 18 Dec 2026 14:32:46 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
