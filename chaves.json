@@ -1,0 +1,2578 @@
+{
+"0777210d": [
+"GET https://cotacao.b3.com.br/mds/api/v1/DerivativeQuotation/DI1",
+17555
+],
+"b32992f0": [
+"GET https://news.google.com/rss/search?q=economia%20OR%20mercado%20OR%20Ibovespa%20OR%20d%C3%B3lar%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+163248
+],
+"f5e55a4e": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json",
+39
+],
+"32fc4e33": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/2?formato=json",
+75
+],
+"39890aec": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/CLP%3DX?range=1y&interval=1d&includePrePost=false",
+26872
+],
+"c618a8b5": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/BRL%3DX?range=1y&interval=1d&includePrePost=false",
+28045
+],
+"b2901a17": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/COP%3DX?range=1y&interval=1d&includePrePost=false",
+26409
+],
+"4d72e728": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/MXN%3DX?range=1y&interval=1d&includePrePost=false",
+28851
+],
+"e88d1ab0": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/ZAR%3DX?range=1y&interval=1d&includePrePost=false",
+28872
+],
+"90267a1e": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?range=1y&interval=1d&includePrePost=false",
+27731
+],
+"e53910ec": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/IDR%3DX?range=1y&interval=1d&includePrePost=false",
+19125
+],
+"da52ca00": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/TRY%3DX?range=1y&interval=1d&includePrePost=false",
+28325
+],
+"a1160aa8": [
+"GET https://www.dadosdemercado.com.br/fluxo",
+353328
+],
+"3aa56800": [
+"GET https://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='JPM366_EMBI366')",
+1294644
+],
+"df440fca": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"1997-01\",\"to\":\"1997-12\"}}",
+13399
+],
+"98080674": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"1998-01\",\"to\":\"1998-12\"}}",
+13349
+],
+"c768d72e": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2000-01\",\"to\":\"2000-12\"}}",
+13513
+],
+"a3c0b3ae": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"1999-01\",\"to\":\"1999-12\"}}",
+13464
+],
+"d2dcd6d4": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2001-01\",\"to\":\"2001-12\"}}",
+13589
+],
+"9d19e4ea": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2002-01\",\"to\":\"2002-12\"}}",
+13668
+],
+"7535e439": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2024-12\",\"to\":\"2024-12\"}}",
+11344
+],
+"773e5f66": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2024-12\",\"to\":\"2024-12\"}}",
+14032
+],
+"1f8c3193": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-01\",\"to\":\"2025-01\"}}",
+11831
+],
+"adfe7d10": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-01\",\"to\":\"2025-01\"}}",
+13921
+],
+"019b24de": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2004-01\",\"to\":\"2004-12\"}}",
+14236
+],
+"760114c4": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2003-01\",\"to\":\"2003-12\"}}",
+14175
+],
+"5565bfff": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-03\",\"to\":\"2025-03\"}}",
+11435
+],
+"436206d6": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-02\",\"to\":\"2025-02\"}}",
+13638
+],
+"558ce008": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-03\",\"to\":\"2025-03\"}}",
+13818
+],
+"302aced9": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-04\",\"to\":\"2025-04\"}}",
+11508
+],
+"246256f1": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-02\",\"to\":\"2025-02\"}}",
+11589
+],
+"55b38e32": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2006-01\",\"to\":\"2006-12\"}}",
+15196
+],
+"f50642b0": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-05\",\"to\":\"2025-05\"}}",
+14129
+],
+"67e67dbb": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-05\",\"to\":\"2025-05\"}}",
+11214
+],
+"981ac6ec": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2005-01\",\"to\":\"2005-12\"}}",
+14886
+],
+"9a6a0a92": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-04\",\"to\":\"2025-04\"}}",
+14310
+],
+"70a48671": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-06\",\"to\":\"2025-06\"}}",
+12256
+],
+"393f168c": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2007-01\",\"to\":\"2007-12\"}}",
+14916
+],
+"7deb4816": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-06\",\"to\":\"2025-06\"}}",
+13991
+],
+"59a5521f": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-07\",\"to\":\"2025-07\"}}",
+11491
+],
+"407ce3f3": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-10\",\"to\":\"2025-10\"}}",
+11973
+],
+"1a0d5208": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-10\",\"to\":\"2025-10\"}}",
+13666
+],
+"0a2c067a": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-08\",\"to\":\"2025-08\"}}",
+13844
+],
+"a7e69228": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-07\",\"to\":\"2025-07\"}}",
+13914
+],
+"ecab8c14": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2009-01\",\"to\":\"2009-12\"}}",
+14731
+],
+"fe1a468e": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2008-01\",\"to\":\"2008-12\"}}",
+14634
+],
+"ef25db19": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-08\",\"to\":\"2025-08\"}}",
+12069
+],
+"6db94828": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2010-01\",\"to\":\"2010-12\"}}",
+14611
+],
+"e8a86d9b": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-12\",\"to\":\"2025-12\"}}",
+11744
+],
+"8b243e76": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-11\",\"to\":\"2025-11\"}}",
+13891
+],
+"ea623eb0": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-09\",\"to\":\"2025-09\"}}",
+13957
+],
+"992c7e63": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-09\",\"to\":\"2025-09\"}}",
+11878
+],
+"383b39cc": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-12\",\"to\":\"2025-12\"}}",
+13827
+],
+"71771fa5": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-11\",\"to\":\"2025-11\"}}",
+11581
+],
+"134de32e": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2011-01\",\"to\":\"2011-12\"}}",
+14659
+],
+"12afc59a": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-01\",\"to\":\"2026-01\"}}",
+13740
+],
+"64707846": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2013-01\",\"to\":\"2013-12\"}}",
+14671
+],
+"f6570cbd": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-01\",\"to\":\"2026-01\"}}",
+11556
+],
+"2cae9a60": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2014-01\",\"to\":\"2014-12\"}}",
+14710
+],
+"53e1b854": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2012-01\",\"to\":\"2012-12\"}}",
+14969
+],
+"77ee5f00": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-02\",\"to\":\"2026-02\"}}",
+13765
+],
+"861924e2": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-03\",\"to\":\"2026-03\"}}",
+13916
+],
+"23e70363": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-02\",\"to\":\"2026-02\"}}",
+11829
+],
+"60ed6801": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-03\",\"to\":\"2026-03\"}}",
+12111
+],
+"878a486b": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-04\",\"to\":\"2026-04\"}}",
+11891
+],
+"bc5ac466": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2015-01\",\"to\":\"2015-12\"}}",
+14979
+],
+"8f70c882": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-07\",\"to\":\"2026-07\"}}",
+13794
+],
+"fb29d494": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2016-01\",\"to\":\"2016-12\"}}",
+15116
+],
+"dfdd096a": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-05\",\"to\":\"2026-05\"}}",
+13559
+],
+"d69fed88": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-06\",\"to\":\"2026-06\"}}",
+13718
+],
+"f27cd93c": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-04\",\"to\":\"2026-04\"}}",
+14063
+],
+"d9cc02eb": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-08\",\"to\":\"2026-08\"}}",
+11731
+],
+"cadec73d": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-05\",\"to\":\"2026-05\"}}",
+11611
+],
+"571d2b09": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-07\",\"to\":\"2026-07\"}}",
+11363
+],
+"5b50cfe2": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-10\",\"to\":\"2026-10\"}}",
+14033
+],
+"2d82c803": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-06\",\"to\":\"2026-06\"}}",
+11750
+],
+"765d259c": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-08\",\"to\":\"2026-08\"}}",
+13950
+],
+"b594c358": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2018-01\",\"to\":\"2018-12\"}}",
+15822
+],
+"f5d0e82a": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-09\",\"to\":\"2026-09\"}}",
+14011
+],
+"b83a5285": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-10\",\"to\":\"2026-10\"}}",
+11565
+],
+"754f82fe": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2017-01\",\"to\":\"2017-12\"}}",
+15116
+],
+"e0f6131e": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2019-01\",\"to\":\"2019-12\"}}",
+15569
+],
+"982fa5dd": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-09\",\"to\":\"2026-09\"}}",
+11367
+],
+"a5ab8e06": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2020-01\",\"to\":\"2020-12\"}}",
+15725
+],
+"8d9f7082": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2022-01\",\"to\":\"2022-12\"}}",
+15844
+],
+"bb283754": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2023-01\",\"to\":\"2023-12\"}}",
+15695
+],
+"5e6014f4": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2021-01\",\"to\":\"2021-12\"}}",
+15454
+],
+"7b5b25d6": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2024-01\",\"to\":\"2024-12\"}}",
+15725
+],
+"39e14d9c": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-01\",\"to\":\"2025-12\"}}",
+15897
+],
+"f3235f5e": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=01/01/2000",
+11980
+],
+"14341490": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4616/dados?formato=json&dataInicial=01/01/2015",
+5828
+],
+"42521a04": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4380/dados?formato=json&dataInicial=01/01/2015",
+5891
+],
+"f11ef580": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?formato=json",
+38
+],
+"2231ccfd": [
+"GET https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/BRA/MEX/CHL/COL/IND/USA/ZAF/IDN/TUR",
+97769
+],
+"8e618a1a": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4382/dados?formato=json&dataInicial=01/01/2015",
+6055
+],
+"b411be1f": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.5760/dados?formato=json&dataInicial=01/01/2015",
+5255
+],
+"2d85b56a": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2015",
+5397
+],
+"58e7c8c0": [
+"GET https://www.imf.org/external/datamapper/api/v1/PCPIPCH/BRA/MEX/CHL/COL/IND/USA/ZAF/IDN/TUR",
+121340
+],
+"9466e52d": [
+"GET https://www.bcb.gov.br/api/servico/sitebcb/historicotaxasjuros",
+102986
+],
+"09185624": [
+"GET https://stats.bis.org/api/v1/data/WS_CBPOL/M.BR+MX+CL+CO+IN+US+ZA+ID+TR/all?lastNObservations=1&format=csv",
+2503
+],
+"bea28611": [
+"GET https://www.tesourotransparente.gov.br/ckan/api/3/action/package_show?id=ab56485b-9c40-4efb-8563-9ce3e1973c4b",
+9993
+],
+"f6f1a87a": [
+"GET https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6561,6562,6564/p/last%2012/c11255/90707/d/v6561%201,v6562%201,v6564%201",
+13231
+],
+"9108c9d6": [
+"POST https://scanner.tradingview.com/brazil/scan\n{\"filter\":[{\"left\":\"type\",\"operation\":\"equal\",\"right\":\"stock\"}],\"markets\":[\"brazil\"],\"symbols\":{\"query\":{\"types\":[]},\"tickers\":[]},\"columns\":[\"industry\",\"price_earnings_ttm\",\"price_book_fq\",\"dividends_yield_current\",\"return_on_equity\",\"debt_to_equity\"",
+419
+],
+"9bf7b7fb": [
+"POST https://scanner.tradingview.com/brazil/scan\n{\"filter\":[{\"left\":\"type\",\"operation\":\"equal\",\"right\":\"stock\"}],\"markets\":[\"brazil\"],\"symbols\":{\"query\":{\"types\":[]},\"tickers\":[]},\"columns\":[\"name\",\"description\",\"close\",\"change\",\"volume\",\"market_cap_basic\",\"sector\",\"industry\",\"price_earnings_ttm\",\"p",
+368415
+],
+"4ceafb10": [
+"GET https://www.fundamentus.com.br/resultado.php",
+764749
+],
+"23bc8c07": [
+"GET https://www.fundamentus.com.br/fii_resultado.php",
+525881
+],
+"f5814767": [
+"POST https://scanner.tradingview.com/brazil/scan\n{\"symbols\":{\"tickers\":[\"BMFBOVESPA:HGLG11\"]},\"columns\":[\"Perf.1M\",\"Perf.6M\",\"Perf.YTD\",\"Perf.Y\",\"Perf.2Y\",\"Perf.3Y\",\"Perf.5Y\",\"dividends_yield_current\"]}",
+180
+],
+"18f2f180": [
+"GET https://www.infomoney.com.br/feed/",
+99129
+],
+"b05828f8": [
+"GET https://www.moneytimes.com.br/feed/",
+59394
+],
+"48f871c9": [
+"GET https://exame.com/feed/",
+43324
+],
+"ca78a615": [
+"GET https://www.seudinheiro.com/feed/",
+106986
+],
+"d1c2c394": [
+"GET https://news.google.com/rss/search?q=Ibovespa%20OR%20Selic%20OR%20%22mercado%20financeiro%22%20OR%20d%C3%B3lar%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+120623
+],
+"89545755": [
+"GET https://news.google.com/rss/search?q=(recomenda%C3%A7%C3%A3o%20OR%20%22pre%C3%A7o-alvo%22%20OR%20rebaixa%20OR%20eleva)%20(BTG%20OR%20XP%20OR%20%22Ita%C3%BA%20BBA%22%20OR%20Safra%20OR%20Goldman%20OR%20%22JPMorgan%22%20OR%20%22Morgan%20Stanley%22%20OR%20Bradesco)%20a%C3%A7%C3%B5es%20when%3A2d&hl=p",
+35386
+],
+"435d05d9": [
+"GET https://news.google.com/rss/search?q=%22carteira%20recomendada%22%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+58867
+],
+"bbac340f": [
+"GET https://www.cnbc.com/id/100003114/device/rss/rss.html",
+20661
+],
+"e0bd8884": [
+"GET https://www.cnbc.com/id/15839069/device/rss/rss.html",
+20183
+],
+"feaf032c": [
+"GET https://feeds.content.dowjones.io/public/rss/mw_topstories",
+8480
+],
+"1914d848": [
+"GET https://www.theguardian.com/world/rss",
+142211
+],
+"f5937002": [
+"GET https://feeds.bbci.co.uk/news/world/rss.xml",
+23924
+],
+"aa7246bf": [
+"GET https://www.aljazeera.com/xml/rss/all.xml",
+17271
+],
+"bb3b94b0": [
+"GET https://www.france24.com/en/rss",
+29408
+],
+"0e258219": [
+"GET https://news.google.com/rss/headlines/section/topic/WORLD?hl=pt-BR&gl=BR&ceid=BR:pt-419",
+222348
+],
+"cb47e742": [
+"GET https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en",
+199152
+],
+"70e66e8b": [
+"GET https://rss.dw.com/rdf/rss-en-world",
+12470
+],
+"0326184c": [
+"GET https://news.google.com/rss/search?q=(Congresso%20OR%20STF%20OR%20Planalto%20OR%20%22C%C3%A2mara%20dos%20Deputados%22%20OR%20Senado%20OR%20ministro)%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+151540
+],
+"0781234b": [
+"GET https://news.google.com/rss/search?q=(Itamaraty%20OR%20%22pol%C3%ADtica%20externa%22%20OR%20%22Mauro%20Vieira%22%20OR%20%22governo%20brasileiro%22)%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+139392
+],
+"264dce61": [
+"GET https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
+53509
+],
+"88ce6a97": [
+"GET https://agenciabrasil.ebc.com.br/rss/politica/feed.xml",
+76901
+],
+"364e7bf0": [
+"GET https://feeds.bbci.co.uk/news/business/rss.xml",
+37327
+],
+"8ea4f671": [
+"GET https://www.ft.com/markets?format=rss",
+11689
+],
+"46d8a71a": [
+"GET https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
+199001
+],
+"f821bad1": [
+"GET https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
+57860
+],
+"c43384b9": [
+"GET https://www.federalreserve.gov/feeds/press_all.xml",
+14863
+],
+"574eca3c": [
+"GET https://news.google.com/rss/search?q=(%22Banco%20Central%22%20OR%20Copom%20OR%20CVM%20OR%20%22Tesouro%20Nacional%22)%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+139106
+],
+"49c19219": [
+"GET https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+17516
+],
+"47fcd4d6": [
+"GET https://news.google.com/rss/search?q=(Ucr%C3%A2nia%20OR%20Ucrania)%20(guerra%20OR%20ofensiva%20OR%20frente%20OR%20R%C3%BAssia)%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+152874
+],
+"3218a7fc": [
+"GET https://news.google.com/rss/search?q=Ukraine%20(front%20OR%20offensive%20OR%20advance%20OR%20Pokrovsk%20OR%20drones%20OR%20%22peace%20talks%22)%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+146692
+],
+"bd4d41fa": [
+"GET https://finance.yahoo.com/news/rssindex",
+4611
+],
+"afc746bf": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/%5EBVSP?range=1d&interval=5m&includePrePost=false",
+6860
+],
+"0dc94191": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=1d&interval=5m&includePrePost=false",
+1155
+],
+"197c8cbf": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1d&interval=5m&includePrePost=false",
+4871
+],
+"3d4328c9": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?range=1d&interval=5m&includePrePost=false",
+4774
+],
+"5932df67": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?range=1d&interval=5m&includePrePost=false",
+4571
+],
+"3b2333e4": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/%5ESTOXX50E?range=1d&interval=5m&includePrePost=false",
+9212
+],
+"274da112": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/%5EFTSE?range=1d&interval=5m&includePrePost=false",
+5465
+],
+"9def0079": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?range=1d&interval=5m&includePrePost=false",
+6359
+],
+"1fbe01c1": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/BRL%3DX?range=1d&interval=5m&includePrePost=false",
+11848
+],
+"e6209115": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/EURBRL%3DX?range=1d&interval=5m&includePrePost=false",
+12793
+],
+"bd55c92f": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=1d&interval=5m&includePrePost=false",
+4956
+],
+"7d680c8c": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1d&interval=5m&includePrePost=false",
+5059
+],
+"7ae8cb50": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=1d&interval=5m&includePrePost=false",
+4839
+],
+"9ac5c4e5": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=1d&interval=5m&includePrePost=false",
+4602
+],
+"9194531f": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=1d&interval=5m&includePrePost=false",
+22640
+],
+"fd22a913": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/EWZ?range=1d&interval=5m&includePrePost=false",
+5057
+],
+"da73b95c": [
+"GET https://conteudos.xpi.com.br/feed/",
+1190
+],
+"c9ba4eba": [
+"GET https://www.cnnbrasil.com.br/economia/feed/",
+194974
+],
+"760b8f38": [
+"GET https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+34143
+],
+"8a2b1b48": [
+"POST https://scanner.tradingview.com/brazil/scan\n{\"symbols\":{\"tickers\":[\"BMFBOVESPA:FVPQ11\",\"BMFBOVESPA:PABY11\",\"BMFBOVESPA:CTXT11\",\"BMFBOVESPA:HERM11\",\"BMFBOVESPA:ABCP11\",\"BMFBOVESPA:FTCE11\",\"BMFBOVESPA:MIST11\",\"BMFBOVESPA:FTLZ11\",\"BMFBOVESPA:FMOF11\",\"BMFBOVESPA:PMOV11\",\"BMFBOVESPA:RTEL11\",\"BMFBOVE",
+60453
+],
+"7762b0be": [
+"POST https://scanner.tradingview.com/brazil/scan\n{\"symbols\":{\"tickers\":[\"BMFBOVESPA:HGAG11\",\"BMFBOVESPA:RZAG11\",\"BMFBOVESPA:ZAVI11\",\"BMFBOVESPA:JASC11\",\"BMFBOVESPA:PNLN11\",\"BMFBOVESPA:EQIR11\",\"BMFBOVESPA:IRIM11\",\"BMFBOVESPA:BTRA11\",\"BMFBOVESPA:SNCI11\",\"BMFBOVESPA:BLCA11\",\"BMFBOVESPA:AURB11\",\"BMFBOVE",
+42695
+],
+"78e332e5": [
+"GET https://kyivindependent.com/news-archive/rss/",
+17087
+],
+"5379cd0b": [
+"GET https://api.gdeltproject.org/api/v2/doc/doc?format=json&mode=artlist&maxrecords=75&sort=datedesc&timespan=24h&query=(war%20OR%20sanctions%20OR%20election%20OR%20summit%20OR%20coup%20OR%20ceasefire%20OR%20missile)%20sourcelang%3Aenglish",
+36162
+],
+"e86ad181": [
+"GET https://api.gdeltproject.org/api/v2/doc/doc?format=json&mode=artlist&maxrecords=50&sort=datedesc&timespan=48h&query=(Ukraine%20OR%20Ukrainian)%20(offensive%20OR%20advance%20OR%20captured%20OR%20frontline)%20sourcelang%3Aenglish",
+22837
+],
+"800b30f8": [
+"GET https://www.suno.com.br/noticias/feed/",
+43210
+],
+"9633e6e9": [
+"GET https://api-comexstat.mdic.gov.br/general/dates/updated",
+133
+],
+"87e66abf": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"1998-01\",\"to\":\"1998-12\"}}",
+12164
+],
+"81086a5d": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"1997-01\",\"to\":\"1997-12\"}}",
+13043
+],
+"1f4a4e5d": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"1999-01\",\"to\":\"1999-12\"}}",
+11842
+],
+"8e990b29": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2000-01\",\"to\":\"2000-12\"}}",
+12710
+],
+"e6b3595f": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2003-01\",\"to\":\"2003-12\"}}",
+12491
+],
+"0d860df9": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2002-01\",\"to\":\"2002-12\"}}",
+12467
+],
+"cd3443db": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2001-01\",\"to\":\"2001-12\"}}",
+12967
+],
+"c2fcb831": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2004-01\",\"to\":\"2004-12\"}}",
+13071
+],
+"de787383": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2005-01\",\"to\":\"2005-12\"}}",
+13286
+],
+"400beb4f": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2007-01\",\"to\":\"2007-12\"}}",
+13708
+],
+"7616bc11": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2006-01\",\"to\":\"2006-12\"}}",
+13799
+],
+"b7104589": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2008-01\",\"to\":\"2008-12\"}}",
+14137
+],
+"c6a2b477": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2012-01\",\"to\":\"2012-12\"}}",
+14859
+],
+"9372617b": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2009-01\",\"to\":\"2009-12\"}}",
+13981
+],
+"e3d37d8f": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2010-01\",\"to\":\"2010-12\"}}",
+14255
+],
+"ffaa5831": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2011-01\",\"to\":\"2011-12\"}}",
+14337
+],
+"22c050e5": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2013-01\",\"to\":\"2013-12\"}}",
+14519
+],
+"3761d94f": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2016-01\",\"to\":\"2016-12\"}}",
+14291
+],
+"ded006f1": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2015-01\",\"to\":\"2015-12\"}}",
+14748
+],
+"bd91558f": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2018-01\",\"to\":\"2018-12\"}}",
+14625
+],
+"d6276c27": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2014-01\",\"to\":\"2014-12\"}}",
+14726
+],
+"beb6e141": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2019-01\",\"to\":\"2019-12\"}}",
+14639
+],
+"d4140f9d": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2017-01\",\"to\":\"2017-12\"}}",
+14707
+],
+"dadd7465": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2020-01\",\"to\":\"2020-12\"}}",
+14972
+],
+"d7e54b0f": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2021-01\",\"to\":\"2021-12\"}}",
+14696
+],
+"0088b4d5": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2022-01\",\"to\":\"2022-12\"}}",
+14835
+],
+"4cfa2dd3": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2023-01\",\"to\":\"2023-12\"}}",
+15100
+],
+"f35f7a07": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-01\",\"to\":\"2025-12\"}}",
+15463
+],
+"b022fa8d": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2024-01\",\"to\":\"2024-12\"}}",
+15245
+],
+"86832461": [
+"GET https://news.google.com/rss/search?q=Ibovespa%20OR%20d%C3%B3lar%20OR%20juros%20OR%20Copom%20OR%20Selic%20OR%20%22Banco%20Central%22%20OR%20%22ministro%20da%20Fazenda%22%20OR%20infla%C3%A7%C3%A3o%20OR%20%22mercado%20financeiro%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+146930
+],
+"bb277303": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/%5EGDAXI?range=1d&interval=5m&includePrePost=false",
+8782
+],
+"05598e76": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?range=1d&interval=5m&includePrePost=false",
+3695
+],
+"24b7d2ff": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?range=1d&interval=5m&includePrePost=false",
+4992
+],
+"c702f99c": [
+"GET https://query1.finance.yahoo.com/v8/finance/chart/ZS%3DF?range=1d&interval=5m&includePrePost=false",
+3240
+],
+"ea778d90": [
+"GET https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
+4341845
+],
+"3773d941": [
+"GET https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+28449
+],
+"30e0e63a": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2020",
+97429
+],
+"3eb498df": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2000&dataFinal=31/12/2009",
+138612
+],
+"20da4ab1": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2010&dataFinal=31/12/2019",
+137099
+],
+"169e1671": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-01\",\"to\":\"2026-11\"},\"details\":[\"country\"]}",
+15601
+],
+"c13a6183": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-01\",\"to\":\"2025-11\"},\"details\":[\"country\"]}",
+15830
+],
+"804c21f2": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-01\",\"to\":\"2026-11\"},\"details\":[\"country\"]}",
+15256
+],
+"c894bd5c": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2025-01\",\"to\":\"2025-11\"},\"details\":[\"country\"]}",
+15311
+],
+"f0da8c1e": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-01\",\"to\":\"2026-11\"},\"details\":[\"heading\"]}",
+254570
+],
+"8cdd8805": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-01\",\"to\":\"2026-11\"},\"details\":[\"heading\"]}",
+255393
+],
+"0114cded": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"details\":[],\"flow\":\"import\",\"monthDetail\":true,\"filters\":[],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2024-12\",\"to\":\"2026-11\"}}",
+87
+],
+"d1368f9c": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"details\":[\"section\"],\"flow\":\"import\",\"monthDetail\":true,\"filters\":[],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2024-12\",\"to\":\"2026-11\"}}",
+87
+],
+"6ec162b5": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-01\",\"to\":\"2026-11\"}}",
+15601
+],
+"0e77b3df": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-11\",\"to\":\"2026-11\"}}",
+11418
+],
+"9a43dca2": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"import\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-01\",\"to\":\"2026-11\"}}",
+15256
+],
+"35a86b99": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"details\":[\"section\"],\"flow\":\"export\",\"monthDetail\":true,\"filters\":[],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2024-12\",\"to\":\"2026-11\"}}",
+87
+],
+"be7b9a08": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"flow\":\"export\",\"monthDetail\":false,\"filters\":[],\"details\":[\"country\"],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2026-11\",\"to\":\"2026-11\"}}",
+13568
+],
+"18e6b0c0": [
+"POST https://api-comexstat.mdic.gov.br/general?language=pt\n{\"details\":[],\"flow\":\"export\",\"monthDetail\":true,\"filters\":[],\"metrics\":[\"metricFOB\"],\"period\":{\"from\":\"2024-12\",\"to\":\"2026-11\"}}",
+87
+],
+"bf0bc5ff": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/CLP%3DX?range=1y&interval=1d&includePrePost=false",
+26848
+],
+"e0efee16": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/BRL%3DX?range=1y&interval=1d&includePrePost=false",
+28018
+],
+"6408daf2": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/BRL%3DX?range=1d&interval=5m&includePrePost=false",
+18026
+],
+"0da1ca5c": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/EURBRL%3DX?range=1d&interval=5m&includePrePost=false",
+19458
+],
+"d4a7ba4c": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1d&interval=5m&includePrePost=false",
+4871
+],
+"715ecc6e": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/%5EDJI?range=1d&interval=5m&includePrePost=false",
+6641
+],
+"c3a9f461": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/%5EFTSE?range=1d&interval=5m&includePrePost=false",
+9151
+],
+"804a4717": [
+"GET https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261211.txt",
+6656
+],
+"f070e3bd": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=5000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27Meta%20para%20",
+304506
+],
+"c33ea957": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=3000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27D%C3%ADvida%20",
+401312
+],
+"af03c6b6": [
+"GET https://statusinvest.com.br/fii/getearnings?IndiceCode=&Filter=&Start=2026-12-13&End=2027-02-11",
+74552
+],
+"2137d9ec": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=29/10/2026&dataFinal=13/12/2026",
+1749
+],
+"abd57ee1": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+556
+],
+"c7b1e622": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.7478/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+557
+],
+"7bcb6d71": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.188/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+558
+],
+"df6f5732": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+557
+],
+"aea0ea58": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+562
+],
+"51845fe6": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.190/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+560
+],
+"9701bc57": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+589
+],
+"7ceb621f": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29604/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+589
+],
+"21576ba4": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+617
+],
+"57fbb872": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+505
+],
+"70adc4d6": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+519
+],
+"07ec7c1b": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+533
+],
+"7f38dba1": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29606/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+589
+],
+"c917d242": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=29/10/2026&dataFinal=13/12/2026",
+1171
+],
+"97cabee3": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+533
+],
+"4217c10e": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados?formato=json&dataInicial=29/10/2026&dataFinal=13/12/2026",
+1132
+],
+"c26b2138": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22707/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+547
+],
+"4768f1b2": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22701/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+561
+],
+"8849296f": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20539/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+561
+],
+"86e431e6": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20714/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+533
+],
+"2ae7ad8f": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.21082/dados?formato=json&dataInicial=09/09/2025&dataFinal=13/12/2026",
+519
+],
+"d43a8a53": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2025&dataFinal=13/12/2026",
+837
+],
+"2721b1ce": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=5000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27Meta%20para%20",
+357423
+],
+"3468c04a": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=3000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27D%C3%ADvida%20",
+506885
+],
+"64cc69ad": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22701/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+561
+],
+"93747394": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20539/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+561
+],
+"4f423bf9": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20714/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+533
+],
+"c15e5a34": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.21082/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+519
+],
+"f25ef76e": [
+"POST https://scanner.tradingview.com/brazil/scan\n{\"symbols\":{\"tickers\":[\"BMFBOVESPA:HGAG11\",\"BMFBOVESPA:RZAG11\",\"BMFBOVESPA:ZAVI11\",\"BMFBOVESPA:JASC11\",\"BMFBOVESPA:PNLN11\",\"BMFBOVESPA:EQIR11\",\"BMFBOVESPA:IRIM11\",\"BMFBOVESPA:BTRA11\",\"BMFBOVESPA:SNCI11\",\"BMFBOVESPA:BLCA11\",\"BMFBOVESPA:AURB11\",\"BMFBOVE",
+43350
+],
+"d243b374": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados?formato=json&dataInicial=30/10/2026&dataFinal=14/12/2026",
+1103
+],
+"74b5f68b": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=30/10/2026&dataFinal=14/12/2026",
+1749
+],
+"fcd2cf2d": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+557
+],
+"713bd3dd": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.7478/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+557
+],
+"32dd70a2": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+556
+],
+"672dbc32": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.188/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+558
+],
+"d7e7db77": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+562
+],
+"19e269f9": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.190/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+560
+],
+"bdfe9104": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29604/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+589
+],
+"6fff7162": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29606/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+589
+],
+"f549d769": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+519
+],
+"97e15a6d": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+505
+],
+"b95a6fdb": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+617
+],
+"d6fe15e8": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+533
+],
+"ed618cac": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+589
+],
+"cdc8dccd": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=30/10/2026&dataFinal=14/12/2026",
+1171
+],
+"72d14257": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22707/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+547
+],
+"5a7987c0": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=10/09/2025&dataFinal=14/12/2026",
+533
+],
+"7f50fb4e": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=3000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20'PIB%20Total'%20or%20Indicador%20eq%20'IPCA'%20or%20Indicador%20eq%20'Selic'%20or%20Indicador%20eq%20'D%C3%ADvida%20bruta%20do%20g",
+506885
+],
+"f3044c87": [
+"GET https://statusinvest.com.br/acao/getearnings?IndiceCode=ibovespa&Filter=&Start=2026-12-14&End=2027-02-12",
+18302
+],
+"e2dc4711": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados?formato=json&dataInicial=30/10/2026&dataFinal=14/12/2026",
+1132
+],
+"f88fc1c2": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2025&dataFinal=14/12/2026",
+837
+],
+"0cfba3c4": [
+"GET https://statusinvest.com.br/fii/getearnings?IndiceCode=&Filter=&Start=2026-12-14&End=2027-02-12",
+89382
+],
+"c5b08eac": [
+"GET https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261214.txt",
+6651
+],
+"8bb6d000": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=5000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20'IPCA'%20or%20Indicador%20eq%20'PIB%20Total'%20or%20Indicador%20eq%20'Selic'%20or%20Indicador%20eq%20'Meta%20para%20taxa%20over-se",
+357423
+],
+"e6ed34cb": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=5000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27Meta%20para%20",
+344186
+],
+"ff1fb680": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=3000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27D%C3%ADvida%20",
+485766
+],
+"60f5e8f6": [
+"GET https://statusinvest.com.br/fii/getearnings?IndiceCode=&Filter=&Start=2026-12-15&End=2027-02-13",
+39898
+],
+"54cd19d1": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=31/10/2026&dataFinal=15/12/2026",
+1749
+],
+"178604e7": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.7478/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+557
+],
+"520b6c5e": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados?formato=json&dataInicial=31/10/2026&dataFinal=15/12/2026",
+1103
+],
+"dbe6e968": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+556
+],
+"38901ef7": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+557
+],
+"de044f38": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.188/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+558
+],
+"51d69c19": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+562
+],
+"aaa81d43": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.190/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+560
+],
+"02e3ff28": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29606/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+589
+],
+"e65751aa": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+589
+],
+"38655c22": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29604/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+589
+],
+"29de2aad": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+617
+],
+"567e6537": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+505
+],
+"524914b3": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+519
+],
+"1e9aa0bf": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados?formato=json&dataInicial=31/10/2026&dataFinal=15/12/2026",
+1132
+],
+"71a348be": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+533
+],
+"9a3b47f9": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22707/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+547
+],
+"a089b977": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22701/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+561
+],
+"f334c632": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20539/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+561
+],
+"e007ef43": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20714/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+533
+],
+"9df3323b": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=31/10/2026&dataFinal=15/12/2026",
+1171
+],
+"92728fd2": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.21082/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+519
+],
+"b3ebd8e6": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataInicial=11/09/2025&dataFinal=15/12/2026",
+533
+],
+"316dac29": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2025&dataFinal=15/12/2026",
+837
+],
+"ef2b1d6d": [
+"GET https://statusinvest.com.br/acao/getearnings?IndiceCode=ibovespa&Filter=&Start=2026-12-15&End=2027-02-13",
+18926
+],
+"4157095b": [
+"GET https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261215.txt",
+6649
+],
+"827b18bc": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=5000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27Meta%20para%20",
+330947
+],
+"606cf125": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=3000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27D%C3%ADvida%20",
+464655
+],
+"c84f9d58": [
+"GET https://statusinvest.com.br/fii/getearnings?IndiceCode=&Filter=&Start=2026-12-16&End=2027-02-14",
+32944
+],
+"f1c81452": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/11/2026&dataFinal=16/12/2026",
+1749
+],
+"2a2def95": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+557
+],
+"5f7f50c5": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados?formato=json&dataInicial=01/11/2026&dataFinal=16/12/2026",
+1141
+],
+"44bfaf85": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.7478/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+557
+],
+"68ca26ef": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+562
+],
+"94082456": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+556
+],
+"527385e1": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.190/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+560
+],
+"2c1e1508": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+589
+],
+"0878c4a6": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.188/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+558
+],
+"bca01916": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29606/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+589
+],
+"b3036480": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29604/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+589
+],
+"44e597d5": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+505
+],
+"233d6551": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+519
+],
+"6c10d614": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+533
+],
+"d65188b3": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+617
+],
+"c6a8aa34": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/11/2026&dataFinal=16/12/2026",
+1210
+],
+"0b345d6c": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+533
+],
+"284c7b58": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados?formato=json&dataInicial=01/11/2026&dataFinal=16/12/2026",
+1171
+],
+"a1d8fccf": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22707/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+547
+],
+"7dc66490": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20539/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+561
+],
+"87d357e1": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20714/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+533
+],
+"133ad130": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.21082/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+519
+],
+"92278a15": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22701/dados?formato=json&dataInicial=12/09/2025&dataFinal=16/12/2026",
+561
+],
+"16918140": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2025&dataFinal=16/12/2026",
+837
+],
+"a47d703f": [
+"GET https://statusinvest.com.br/acao/getearnings?IndiceCode=ibovespa&Filter=&Start=2026-12-16&End=2027-02-14",
+20546
+],
+"9e479e32": [
+"GET https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261216.txt",
+6603
+],
+"438ef734": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/COP%3DX?range=1y&interval=1d&includePrePost=false",
+26317
+],
+"4eadb04e": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=1d&interval=5m&includePrePost=false",
+15908
+],
+"922f9f29": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/ZS%3DF?range=1d&interval=5m&includePrePost=false",
+8936
+],
+"6358aec6": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/%5EIXIC?range=1d&interval=5m&includePrePost=false",
+6993
+],
+"c1846367": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/%5ESTOXX50E?range=1d&interval=5m&includePrePost=false",
+9166
+],
+"4be01c86": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/%5EGDAXI?range=1d&interval=5m&includePrePost=false",
+8840
+],
+"f8a485e8": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/GC%3DF?range=1d&interval=5m&includePrePost=false",
+16611
+],
+"fbc365ce": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/%5EN225?range=1d&interval=5m&includePrePost=false",
+6421
+],
+"182b24bf": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/%5EHSI?range=1d&interval=5m&includePrePost=false",
+6788
+],
+"06b9c6d8": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/%5EVIX?range=1d&interval=5m&includePrePost=false",
+13767
+],
+"d07e750c": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/EWZ?range=1d&interval=5m&includePrePost=false",
+6935
+],
+"2c86f331": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=5000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27Meta%20para%20",
+317708
+],
+"d2a028d2": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=3000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27D%C3%ADvida%20",
+443541
+],
+"183939d9": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados?formato=json&dataInicial=02/11/2026&dataFinal=17/12/2026",
+1179
+],
+"835b12a3": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.7478/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+557
+],
+"daee70ce": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=02/11/2026&dataFinal=17/12/2026",
+1749
+],
+"3ade1f73": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+557
+],
+"0cc97440": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+556
+],
+"06069250": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.188/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+558
+],
+"2ae391dd": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+562
+],
+"caacee72": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+589
+],
+"fd216aea": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29604/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+589
+],
+"b939ca00": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29606/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+589
+],
+"ec6b3db3": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+505
+],
+"7228120f": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.190/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+560
+],
+"a9e1216e": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+533
+],
+"fbf39d06": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+533
+],
+"2d29d4c1": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+617
+],
+"39de887c": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=02/11/2026&dataFinal=17/12/2026",
+1249
+],
+"8430d0c0": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados?formato=json&dataInicial=02/11/2026&dataFinal=17/12/2026",
+1210
+],
+"7d46dabd": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22707/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+547
+],
+"383b8cbf": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+519
+],
+"a2d7b9f3": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22701/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+561
+],
+"b24e6dfa": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20539/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+561
+],
+"ded2ab1a": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.21082/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+519
+],
+"a787e40f": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20714/dados?formato=json&dataInicial=13/09/2025&dataFinal=17/12/2026",
+533
+],
+"497c4a9f": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2025&dataFinal=17/12/2026",
+837
+],
+"48a5d8be": [
+"GET https://statusinvest.com.br/fii/getearnings?IndiceCode=&Filter=&Start=2026-12-17&End=2027-02-15",
+36096
+],
+"bbb95a27": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=5000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20'IPCA'%20or%20Indicador%20eq%20'PIB%20Total'%20or%20Indicador%20eq%20'Selic'%20or%20Indicador%20eq%20'Meta%20para%20taxa%20over-se",
+317708
+],
+"201c4e41": [
+"GET https://statusinvest.com.br/acao/getearnings?IndiceCode=ibovespa&Filter=&Start=2026-12-17&End=2027-02-15",
+18548
+],
+"007a5471": [
+"GET https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261217.txt",
+6681
+],
+"bc2c5c82": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=5000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27Meta%20para%20",
+317708
+],
+"1ad332bf": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=3000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27D%C3%ADvida%20",
+422420
+],
+"4e485927": [
+"GET https://statusinvest.com.br/acao/getearnings?IndiceCode=ibovespa&Filter=&Start=2026-12-18&End=2027-02-16",
+16910
+],
+"1fa726e4": [
+"GET https://statusinvest.com.br/fii/getearnings?IndiceCode=&Filter=&Start=2026-12-18&End=2027-02-16",
+30347
+],
+"47698001": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados?formato=json&dataInicial=03/11/2026&dataFinal=18/12/2026",
+1217
+],
+"a5a7e56d": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.7478/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+557
+],
+"81f1b402": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=03/11/2026&dataFinal=18/12/2026",
+1749
+],
+"4b1918c2": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+556
+],
+"9dcb6fbd": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+557
+],
+"c1440852": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.188/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+558
+],
+"821938a4": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+589
+],
+"7133f759": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.190/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+560
+],
+"43db028c": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29604/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+589
+],
+"5f41c3c7": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+562
+],
+"573b91db": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+617
+],
+"deb12382": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29606/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+589
+],
+"1b597620": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+533
+],
+"fb24a788": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+533
+],
+"a51676fd": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+505
+],
+"0a54e054": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=03/11/2026&dataFinal=18/12/2026",
+1288
+],
+"b9c5c920": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados?formato=json&dataInicial=03/11/2026&dataFinal=18/12/2026",
+1249
+],
+"e79d8909": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+519
+],
+"10b20927": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22707/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+586
+],
+"05c50a3d": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22701/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+601
+],
+"47220f1c": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20539/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+561
+],
+"a693c959": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20714/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+533
+],
+"7750cbbc": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.21082/dados?formato=json&dataInicial=14/09/2025&dataFinal=18/12/2026",
+519
+],
+"47089e7e": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2025&dataFinal=18/12/2026",
+837
+],
+"850253a7": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/ZAR%3DX?range=1y&interval=1d&includePrePost=false",
+28827
+],
+"b1fd0c85": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/INR%3DX?range=1y&interval=1d&includePrePost=false",
+27692
+],
+"564d30e8": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/%5EBVSP?range=1d&interval=5m&includePrePost=false",
+6883
+],
+"e55cc389": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1d&interval=5m&includePrePost=false",
+5063
+],
+"7be39ecd": [
+"GET https://query2.finance.yahoo.com/v8/finance/chart/CL%3DF?range=1d&interval=5m&includePrePost=false",
+4840
+],
+"585f6840": [
+"GET https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261218.txt",
+6674
+],
+"be0c392f": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=5000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27Meta%20para%20",
+317708
+],
+"91890c64": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=3000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27D%C3%ADvida%20",
+401299
+],
+"395b15ee": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=04/11/2026&dataFinal=19/12/2026",
+1749
+],
+"9162e378": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+556
+],
+"91b0aacf": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+557
+],
+"5ad37c4d": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados?formato=json&dataInicial=04/11/2026&dataFinal=19/12/2026",
+1179
+],
+"073ceb08": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.188/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+558
+],
+"39df98bf": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.7478/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+557
+],
+"2cb582b9": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+562
+],
+"2e56bfab": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.190/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+560
+],
+"443ad0c2": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29604/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+589
+],
+"633a065a": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+589
+],
+"9cc5e538": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29606/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+589
+],
+"d23d670f": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+505
+],
+"edd10c5b": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+519
+],
+"230a0676": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+533
+],
+"93516a1d": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+617
+],
+"8eb96bfc": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=04/11/2026&dataFinal=19/12/2026",
+1249
+],
+"cc22a0e0": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados?formato=json&dataInicial=04/11/2026&dataFinal=19/12/2026",
+1210
+],
+"32e6c19e": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+533
+],
+"07e1d419": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22707/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+586
+],
+"f9aa454f": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22701/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+601
+],
+"a2ed8192": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20539/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+561
+],
+"63b691ab": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20714/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+533
+],
+"a2f09db2": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.21082/dados?formato=json&dataInicial=15/09/2025&dataFinal=19/12/2026",
+519
+],
+"cf4ac395": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2025&dataFinal=19/12/2026",
+837
+],
+"ea65e4fd": [
+"GET https://statusinvest.com.br/acao/getearnings?IndiceCode=ibovespa&Filter=&Start=2026-12-19&End=2027-02-17",
+16612
+],
+"80e61d98": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados?formato=json&dataInicial=05/11/2026&dataFinal=20/12/2026",
+1141
+],
+"3d0c3587": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+556
+],
+"151a4e1b": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=05/11/2026&dataFinal=20/12/2026",
+1749
+],
+"520fcf30": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+557
+],
+"ff786317": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.188/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+558
+],
+"45cf5e20": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.7478/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+557
+],
+"5c33e6a1": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=5000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27Meta%20para%20",
+304479
+],
+"c10ca6fc": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.190/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+560
+],
+"31afb249": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29604/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+589
+],
+"d81de262": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+562
+],
+"87326f16": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+617
+],
+"29158947": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29606/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+589
+],
+"d887f051": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+589
+],
+"68eeb370": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+505
+],
+"1539a675": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=05/11/2026&dataFinal=20/12/2026",
+1210
+],
+"1366306c": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+519
+],
+"3c77536d": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+533
+],
+"10770e79": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados?formato=json&dataInicial=05/11/2026&dataFinal=20/12/2026",
+1171
+],
+"df259cc2": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22707/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+586
+],
+"c9f78ca5": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+533
+],
+"ba0969b0": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22701/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+601
+],
+"205a2a59": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20539/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+561
+],
+"63296a79": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.21082/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+519
+],
+"f66c78fc": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20714/dados?formato=json&dataInicial=16/09/2025&dataFinal=20/12/2026",
+533
+],
+"bf477f25": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2025&dataFinal=20/12/2026",
+837
+],
+"61e7e1b9": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=3000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27D%C3%ADvida%20",
+401299
+],
+"de0fbfcc": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados?formato=json&dataInicial=06/11/2026&dataFinal=21/12/2026",
+1141
+],
+"034e91b7": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=06/11/2026&dataFinal=21/12/2026",
+1749
+],
+"53c07af9": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+556
+],
+"9d23b286": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+557
+],
+"f32bfdf6": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.7478/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+557
+],
+"fd4cb3d8": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+562
+],
+"d75a6ed2": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.190/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+560
+],
+"dfbe80a3": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+589
+],
+"6bd4deec": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=5000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27Meta%20para%20",
+357403
+],
+"43087f49": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.188/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+558
+],
+"7ba927b9": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29606/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+589
+],
+"391b9b6c": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+617
+],
+"7b8111c6": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+505
+],
+"0d5083c2": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+519
+],
+"a3e55cfb": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29604/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+589
+],
+"c1e3b33f": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+533
+],
+"1cb32077": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+533
+],
+"0b04096d": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=06/11/2026&dataFinal=21/12/2026",
+1210
+],
+"debaa671": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados?formato=json&dataInicial=06/11/2026&dataFinal=21/12/2026",
+1171
+],
+"f8015bb8": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22707/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+586
+],
+"0cba40d2": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20714/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+533
+],
+"051d4d06": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22701/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+601
+],
+"5c1c284b": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20539/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+561
+],
+"bc00506b": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.21082/dados?formato=json&dataInicial=17/09/2025&dataFinal=21/12/2026",
+519
+],
+"e827894e": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2025&dataFinal=21/12/2026",
+837
+],
+"2286e536": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=3000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27D%C3%ADvida%20",
+506840
+],
+"a3d1e352": [
+"GET https://statusinvest.com.br/acao/getearnings?IndiceCode=ibovespa&Filter=&Start=2026-12-21&End=2027-02-19",
+18896
+],
+"07d7347b": [
+"POST https://scanner.tradingview.com/brazil/scan\n{\"symbols\":{\"tickers\":[\"BMFBOVESPA:HGAG11\",\"BMFBOVESPA:RZAG11\",\"BMFBOVESPA:ZAVI11\",\"BMFBOVESPA:JASC11\",\"BMFBOVESPA:PNLN11\",\"BMFBOVESPA:EQIR11\",\"BMFBOVESPA:IRIM11\",\"BMFBOVESPA:BTRA11\",\"BMFBOVESPA:SNCI11\",\"BMFBOVESPA:BLCA11\",\"BMFBOVESPA:AURB11\",\"BMFBOVE",
+43967
+],
+"e9dc6229": [
+"GET https://statusinvest.com.br/fii/getearnings?IndiceCode=&Filter=&Start=2026-12-21&End=2027-02-19",
+25158
+],
+"e0936ec4": [
+"GET https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261221.txt",
+6607
+],
+"17d75cbb": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=5000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27Meta%20para%20",
+344174
+],
+"55ac0db3": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=3000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27D%C3%ADvida%20",
+485720
+],
+"be252c6a": [
+"GET https://statusinvest.com.br/fii/getearnings?IndiceCode=&Filter=&Start=2026-12-22&End=2027-02-20",
+17423
+],
+"674d755c": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados?formato=json&dataInicial=07/11/2026&dataFinal=22/12/2026",
+1141
+],
+"bd0a9453": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=07/11/2026&dataFinal=22/12/2026",
+1749
+],
+"952c99e0": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+557
+],
+"ae315e50": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.7478/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+557
+],
+"1692a753": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+556
+],
+"86697c63": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.188/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+558
+],
+"92d75eb2": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+562
+],
+"c29dafdd": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+589
+],
+"ee63de25": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29604/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+589
+],
+"2f587004": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.190/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+560
+],
+"5b8f28ce": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+617
+],
+"3d563613": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29606/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+589
+],
+"bbefcb34": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+519
+],
+"916cd37d": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=07/11/2026&dataFinal=22/12/2026",
+1210
+],
+"0677e320": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+505
+],
+"a8a6e371": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+533
+],
+"8eb77e71": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados?formato=json&dataInicial=07/11/2026&dataFinal=22/12/2026",
+1171
+],
+"a86dd6f9": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+533
+],
+"222bb092": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22707/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+586
+],
+"66d080f5": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20539/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+561
+],
+"64b84204": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20714/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+533
+],
+"a4005395": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.21082/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+519
+],
+"fd263460": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22701/dados?formato=json&dataInicial=18/09/2025&dataFinal=22/12/2026",
+601
+],
+"b322c88b": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2025&dataFinal=22/12/2026",
+837
+],
+"94233fc9": [
+"GET https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261222.txt",
+6662
+],
+"95bbea9f": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=08/11/2026&dataFinal=23/12/2026",
+1749
+],
+"e1bfefc8": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados?formato=json&dataInicial=08/11/2026&dataFinal=23/12/2026",
+1179
+],
+"45abdec9": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+556
+],
+"176fcdba": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+557
+],
+"0eaa62aa": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.7478/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+594
+],
+"d62cec99": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.188/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+558
+],
+"22afcf7b": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+589
+],
+"2243c43e": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.190/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+560
+],
+"1e5e3d7e": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=5000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27Meta%20para%20",
+330943
+],
+"8e29fa30": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+617
+],
+"7d286889": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29606/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+589
+],
+"8d604694": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+562
+],
+"b27e58fa": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+505
+],
+"dbed022e": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+519
+],
+"cf1c8c2f": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+533
+],
+"f39341a3": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29604/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+589
+],
+"2499d097": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+533
+],
+"6c55c07d": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=08/11/2026&dataFinal=23/12/2026",
+1249
+],
+"2b35ec79": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados?formato=json&dataInicial=08/11/2026&dataFinal=23/12/2026",
+1210
+],
+"ec541bf4": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22707/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+586
+],
+"7f69683a": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22701/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+601
+],
+"29498d73": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20539/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+561
+],
+"57a3963e": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20714/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+533
+],
+"9eb95c93": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.21082/dados?formato=json&dataInicial=19/09/2025&dataFinal=23/12/2026",
+519
+],
+"fa62f85c": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2025&dataFinal=23/12/2026",
+837
+],
+"e16fc8c8": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=3000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27D%C3%ADvida%20",
+464599
+],
+"8455701b": [
+"GET https://statusinvest.com.br/acao/getearnings?IndiceCode=ibovespa&Filter=&Start=2026-12-23&End=2027-02-21",
+13316
+],
+"1fb17d2a": [
+"GET https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261223.txt",
+6725
+],
+"b34b5282": [
+"GET https://www.dadosdemercado.com.br/bolsa/investidores-estrangeiros",
+353172
+],
+"a5262e53": [
+"GET https://news.google.com/rss/search?q=%22fluxo%20estrangeiro%22%20OR%20%22capital%20estrangeiro%22%20B3%20when%3A14d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+27509
+],
+"2e9d1418": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados?formato=json&dataInicial=09/11/2026&dataFinal=24/12/2026",
+1217
+],
+"fc72a40b": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.7478/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+594
+],
+"bb3db393": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=09/11/2026&dataFinal=24/12/2026",
+1749
+],
+"08c8a19b": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+557
+],
+"a32afbf0": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+556
+],
+"d4fdda80": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.188/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+558
+],
+"5a308407": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.190/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+560
+],
+"f6732c6a": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+589
+],
+"d45f8982": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29604/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+589
+],
+"cbc2f0b0": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29606/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+589
+],
+"b1db36f1": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+617
+],
+"fdffa74d": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+562
+],
+"db07de6d": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=5000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27Meta%20para%20",
+317709
+],
+"b62eff37": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+519
+],
+"17f79586": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+533
+],
+"ae17b23e": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+533
+],
+"182a4f8d": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=09/11/2026&dataFinal=24/12/2026",
+1288
+],
+"e365c0db": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+505
+],
+"322d102d": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22707/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+586
+],
+"b70c7301": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados?formato=json&dataInicial=09/11/2026&dataFinal=24/12/2026",
+1249
+],
+"70c23c1b": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22701/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+601
+],
+"330eec52": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20539/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+561
+],
+"c4ddd572": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.21082/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+519
+],
+"8f905607": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20714/dados?formato=json&dataInicial=20/09/2025&dataFinal=24/12/2026",
+533
+],
+"b579c5c1": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2025&dataFinal=24/12/2026",
+837
+],
+"0821e48d": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=3000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27D%C3%ADvida%20",
+443479
+],
+"2760ada1": [
+"GET https://statusinvest.com.br/acao/getearnings?IndiceCode=ibovespa&Filter=&Start=2026-12-24&End=2027-02-22",
+12998
+],
+"e486f4ef": [
+"GET https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261224.txt",
+6094
+],
+"3386c366": [
+"GET https://statusinvest.com.br/fii/getearnings?IndiceCode=&Filter=&Start=2026-12-24&End=2027-02-22",
+9431
+],
+"1a46a9b4": [
+"POST https://scanner.tradingview.com/brazil/scan\n{\"symbols\":{\"tickers\":[\"BMFBOVESPA:AAZQ11\",\"BMFBOVESPA:ABCP11\",\"BMFBOVESPA:ADSH11\",\"BMFBOVESPA:AEFI11\",\"BMFBOVESPA:AERO11\",\"BMFBOVESPA:AFCR11\",\"BMFBOVESPA:AFHF11\",\"BMFBOVESPA:AFHI11\",\"BMFBOVESPA:AFOF11\",\"BMFBOVESPA:AGCX11\",\"BMFBOVESPA:AGRX11\",\"BMFBOVE",
+70367
+],
+"b659f26d": [
+"POST https://scanner.tradingview.com/brazil/scan\n{\"symbols\":{\"tickers\":[\"BMFBOVESPA:RBGS11\",\"BMFBOVESPA:RBHG11\",\"BMFBOVESPA:RBHY11\",\"BMFBOVESPA:RBIC11\",\"BMFBOVESPA:RBIR11\",\"BMFBOVESPA:RBIV11\",\"BMFBOVESPA:RBLG11\",\"BMFBOVESPA:RBOP11\",\"BMFBOVESPA:RBRD11\",\"BMFBOVESPA:RBRF11\",\"BMFBOVESPA:RBRI11\",\"BMFBOVE",
+32008
+],
+"78c0093e": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+556
+],
+"e9360a5d": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+557
+],
+"41f5e491": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados?formato=json&dataInicial=10/11/2026&dataFinal=25/12/2026",
+1179
+],
+"42b212ce": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.188/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+558
+],
+"40fc1d28": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=5000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27Meta%20para%20",
+317709
+],
+"54efe269": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.190/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+560
+],
+"ad78dd07": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+562
+],
+"34152c9a": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=10/11/2026&dataFinal=25/12/2026",
+1749
+],
+"44c5ff8d": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.7478/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+594
+],
+"0e22e5c8": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29604/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+589
+],
+"1bd38530": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+589
+],
+"8dc27ffe": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29606/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+589
+],
+"ac7eff99": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+519
+],
+"2fad0a9d": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+505
+],
+"ee3f369b": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+617
+],
+"dd89660c": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+533
+],
+"2e9c1494": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=10/11/2026&dataFinal=25/12/2026",
+1249
+],
+"f45e4104": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+533
+],
+"d994c1e7": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22707/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+586
+],
+"0b755e68": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados?formato=json&dataInicial=10/11/2026&dataFinal=25/12/2026",
+1210
+],
+"512fa4dd": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22701/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+601
+],
+"8a4fb469": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20714/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+533
+],
+"17b971b8": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.21082/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+519
+],
+"233ad318": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20539/dados?formato=json&dataInicial=21/09/2025&dataFinal=25/12/2026",
+561
+],
+"50e49eba": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2025&dataFinal=25/12/2026",
+837
+],
+"e96eb99d": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=3000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27D%C3%ADvida%20",
+422358
+],
+"d6c6dc1f": [
+"GET https://statusinvest.com.br/acao/getearnings?IndiceCode=ibovespa&Filter=&Start=2026-12-25&End=2027-02-23",
+12998
+],
+"29f60480": [
+"GET https://statusinvest.com.br/fii/getearnings?IndiceCode=&Filter=&Start=2026-12-25&End=2027-02-23",
+8714
+],
+"956e2007": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=5000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27Meta%20para%20",
+317709
+],
+"090fcb18": [
+"GET https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=3000&$format=json&$orderby=Data%20desc&$filter=(Indicador%20eq%20%27PIB%20Total%27%20or%20Indicador%20eq%20%27IPCA%27%20or%20Indicador%20eq%20%27Selic%27%20or%20Indicador%20eq%20%27D%C3%ADvida%20",
+422358
+],
+"c48ac641": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados?formato=json&dataInicial=11/11/2026&dataFinal=26/12/2026",
+1141
+],
+"a5db2f66": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=11/11/2026&dataFinal=26/12/2026",
+1749
+],
+"2af054f3": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+557
+],
+"97069a1c": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+556
+],
+"fd7780ac": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.188/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+558
+],
+"47fbb423": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.7478/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+594
+],
+"febab335": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+562
+],
+"487e8a6f": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.190/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+560
+],
+"17f0c84e": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+589
+],
+"d74b9066": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29604/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+589
+],
+"bf8115dc": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.29606/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+589
+],
+"d2e9751f": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+519
+],
+"7413fd33": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+505
+],
+"33854a54": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=11/11/2026&dataFinal=26/12/2026",
+1210
+],
+"ce3710a9": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+617
+],
+"c0a593e2": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+533
+],
+"ac2d1478": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados?formato=json&dataInicial=11/11/2026&dataFinal=26/12/2026",
+1171
+],
+"4bbc4f95": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22707/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+586
+],
+"981a220a": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+533
+],
+"92e9ef73": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.22701/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+601
+],
+"bf03f776": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20539/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+561
+],
+"7dde5c6f": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.20714/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+533
+],
+"1ce02496": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.21082/dados?formato=json&dataInicial=22/09/2025&dataFinal=26/12/2026",
+519
+],
+"1c744b97": [
+"GET https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2025&dataFinal=26/12/2026",
+837
+],
+"1aa10841": [
+"GET https://statusinvest.com.br/acao/getearnings?IndiceCode=ibovespa&Filter=&Start=2026-12-26&End=2027-02-24",
+14076
+],
+"4f0b218a": [
+"GET https://statusinvest.com.br/fii/getearnings?IndiceCode=&Filter=&Start=2026-12-26&End=2027-02-24",
+8714
+]
+}

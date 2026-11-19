@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <title><![CDATA[BBC News]]></title>
+        <description><![CDATA[BBC News - Europe]]></description>
+        <link>https://www.bbc.co.uk/news/world/europe</link>
+        <image>
+            <url>https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif</url>
+            <title>BBC News</title>
+            <link>https://www.bbc.co.uk/news/world/europe</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Sat, 26 Dec 2026 23:37:11 GMT</lastBuildDate>
+        <atom:link href="https://feeds.bbci.co.uk/news/world/europe/rss.xml" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
+        <language><![CDATA[en-gb]]></language>
+        <ttl>15</ttl>
+        <item>
+            <title><![CDATA[Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire]]></title>
+            <description><![CDATA[His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqlyyvv34eydo#0</guid>
+            <pubDate>Sat, 26 Dec 2026 13:05:14 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Finland accuses Russia of new airspace violation, days after shooting down suspected missile]]></title>
+            <description><![CDATA[Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo#0</guid>
+            <pubDate>Sat, 26 Dec 2026 16:48:08 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing]]></title>
+            <description><![CDATA[The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless. ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/crp331wp7gnlo#0</guid>
+            <pubDate>Fri, 25 Dec 2026 16:09:00 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare]]></title>
+            <description><![CDATA[In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity. ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cxyvv777r1rdo#0</guid>
+            <pubDate>Thu, 24 Dec 2026 12:52:12 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Sale of Meta smart glasses banned in Netherlands]]></title>
+            <description><![CDATA[Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqdrrd642v36o#0</guid>
+            <pubDate>Thu, 24 Dec 2026 16:40:54 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Belgium's king uses Christmas message to call for end to political crisis]]></title>
+            <description><![CDATA[King Philippe accuses "partisan interests" of prevailing over "the common good" in his speech following the resignation of the prime minister.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c65yyrjn18vno#0</guid>
+            <pubDate>Thu, 24 Dec 2026 16:58:08 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Greek PM's nephew briefly detained over refusal to testify in wiretap scandal]]></title>
+            <description><![CDATA[Grigoris Dimitriadis repeatedly refused to testify in a trial involving a scandal surrounding Predator spyware.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ck622rypgmezo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ck622rypgmezo#0</guid>
+            <pubDate>Wed, 23 Dec 2026 18:27:54 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab03/live/b431aeb0-fefa-11f1-b2da-2b3f653cd9b4.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Serbia's student movement finally agrees choice for PM two months after ousting Vučić]]></title>
+            <description><![CDATA[As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o#1</guid>
+            <pubDate>Wed, 23 Dec 2026 08:03:46 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Surrogacy ban in Georgia leaves couples racing to save their embryos]]></title>
+            <description><![CDATA[As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw7727lxj6v6o#1</guid>
+            <pubDate>Wed, 23 Dec 2026 00:24:28 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9c7/live/089b86c0-fb03-11f1-a65e-c357c97eeb8b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Man fined €150 for early alarm clock in Austria]]></title>
+            <description><![CDATA[Residents have now raised their voices in defence of the offender - arguing that the penalty was disproportionate.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c65yy50xly3lo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c65yy50xly3lo#1</guid>
+            <pubDate>Tue, 22 Dec 2026 11:07:35 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74e9/live/c7561fb0-fdee-11f1-aeca-836e7cd560a6.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Serbia blast death toll rises to 20 as Russia continues to deny involvement]]></title>
+            <description><![CDATA[Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are "baseless".]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm5yy961lk41o#1</guid>
+            <pubDate>Tue, 22 Dec 2026 12:57:35 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss]]></title>
+            <description><![CDATA[Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final. ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ck799nqplw8eo#1</guid>
+            <pubDate>Tue, 22 Dec 2026 16:41:08 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Alleged Serbian war criminal to be extradited from UK]]></title>
+            <description><![CDATA[Boro Marusic is to face trial in Croatia over alleged war crimes committed in 1991.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cx300l79q1zdo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cx300l79q1zdo#1</guid>
+            <pubDate>Tue, 22 Dec 2026 17:48:49 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a604/live/694907a0-fe18-11f1-946f-6352b676968a.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why the world's seemingly unshakeable powers may be more fragile than they look]]></title>
+            <description><![CDATA[Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o#2</guid>
+            <pubDate>Fri, 25 Dec 2026 00:02:53 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[What we know about Ukraine's new ballistic missile]]></title>
+            <description><![CDATA[President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c9lyylzgen4xo#2</guid>
+            <pubDate>Tue, 22 Dec 2026 20:04:03 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Ukrainians in 'tormented city' see life upended by Russian strikes]]></title>
+            <description><![CDATA[Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks. ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqrkkm5v2038o#2</guid>
+            <pubDate>Mon, 21 Dec 2026 18:35:49 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals]]></title>
+            <description><![CDATA[There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c804wxv7nl65o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c804wxv7nl65o#2</guid>
+            <pubDate>Mon, 21 Dec 2026 10:11:38 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4331/live/31cb07d0-fd26-11f1-83aa-1be806eb3ef7.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Churchill's last surviving female spy tells how she smuggled secrets past the Nazis]]></title>
+            <description><![CDATA[Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cr62ppey5peeo#2</guid>
+            <pubDate>Sat, 19 Dec 2026 05:57:02 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8894/live/51f31ec0-fa3e-11f1-857b-116d6e26972c.png"/>
+        </item>
+        <item>
+            <title><![CDATA['The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians]]></title>
+            <description><![CDATA[A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.
+]]></description>
+            <link>https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c37004k7zk2ro#3</guid>
+            <pubDate>Thu, 24 Dec 2026 19:53:56 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['We wish it could last longer' - Ukrainians enjoy calm during ceasefire]]></title>
+            <description><![CDATA[Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.
+]]></description>
+            <link>https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c8e33y26x5ezo#3</guid>
+            <pubDate>Thu, 24 Dec 2026 12:22:55 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b14/live/d95f6bd0-ff97-11f1-857b-116d6e26972c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Kremlin dismisses calls to extend 48-hour Ukraine truce]]></title>
+            <description><![CDATA[It follows calls from the Ukrainian President and several European countries for a longer ceasefire.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c9e88dn0m567o#3</guid>
+            <pubDate>Thu, 24 Dec 2026 14:15:54 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1e1/live/f3458380-ffa2-11f1-83aa-1be806eb3ef7.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Deadly strike on Kyiv damages homes and school ahead of ceasefire]]></title>
+            <description><![CDATA[The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cwlyylmzlme2o#3</guid>
+            <pubDate>Wed, 23 Dec 2026 14:08:12 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg"/>
+        </item>
+    </channel>
+</rss>
