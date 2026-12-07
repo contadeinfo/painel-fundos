@@ -1,0 +1,26 @@
+name: Boletim ANBIMA
+
+on:
+  schedule:
+    - cron: '23 14 1-12 * 1-5'   # dias úteis do início do mês, 11h23 de Brasília (o boletim sai no 5º dia útil)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  anbima:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/anbima.py
+      - name: Publica
+        run: |
+          git config user.name  "robo-peers"
+          git config user.email "robo-peers@users.noreply.github.com"
+          git add data/anbima
+          git diff --cached --quiet && echo "sem mudanças" || (git commit -m "boletim ANBIMA $(date -u +%F)" && for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep $((i*7)); done)
