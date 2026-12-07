@@ -6,7 +6,8 @@ Saída: data/industria_longa.json  ->  {"gerado_em", "meses": {"AAAAMM": {"ate":
 - Classe de cada fundo: cadastro novo (Resolução 175, registro_classe) e, para fundos antigos ou encerrados,
   o cadastro antigo (cad_fi.csv). Classes antigas são agrupadas: curto prazo, referenciado e dívida externa
   entram em Renda Fixa.
-- Para não contar o mesmo dinheiro duas vezes, ficam de fora os fundos de cotas (que aplicam em outros fundos).
+- Para não contar o mesmo dinheiro duas vezes, "classes" deixa de fora os fundos de cotas (que aplicam em outros fundos);
+  "com_fic" soma todos, inclusive os de cotas (critério usado por alguns provedores, para comparação).
 - Captação líquida = soma diária de aplicações menos resgates (CAPTC_DIA - RESG_DIA), sem as subclasses.
 - Meses já calculados não são refeitos, exceto os 3 mais recentes (a CVM revisa).
 """
@@ -66,8 +67,6 @@ def soma_zip(z, CAD, so_mes=None):
                     info = visto.get(c)
                     if info is None:
                         info = visto[c] = CAD.get(so_digitos(c), ('Sem cadastro', ''))
-                    if info[1] == 'S':
-                        continue
                     d = r[idt][:10]
                     am = d[:4] + d[5:7]
                     if so_mes and am != so_mes:
@@ -76,12 +75,15 @@ def soma_zip(z, CAD, so_mes=None):
                         v = float(r[icap] or 0) - float(r[ires] or 0)
                     except ValueError:
                         continue
-                    m = out.setdefault(am, {'classes': {}, 'ate': d})
-                    m['classes'][info[0]] = m['classes'].get(info[0], 0.0) + v
+                    m = out.setdefault(am, {'classes': {}, 'com_fic': {}, 'ate': d})
+                    m['com_fic'][info[0]] = m['com_fic'].get(info[0], 0.0) + v      # todos os fundos, inclusive de cotas
+                    if info[1] != 'S':
+                        m['classes'][info[0]] = m['classes'].get(info[0], 0.0) + v
                     if d > m['ate']:
                         m['ate'] = d
     for m in out.values():
         m['classes'] = {k: round(v, 2) for k, v in m['classes'].items()}
+        m['com_fic'] = {k: round(v, 2) for k, v in m['com_fic'].items()}
     return out
 
 
@@ -101,7 +103,7 @@ def main():
             a, m = a - 1, 12
     for ano in range(INICIO, hoje.year + 1):
         meses = [f'{ano}{mm:02d}' for mm in range(1, 13) if f'{ano}{mm:02d}' <= f'{hoje:%Y%m}']
-        falta = [x for x in meses if x not in H or x in recentes]
+        falta = [x for x in meses if x not in H or x in recentes or 'com_fic' not in H[x]]
         if not falta:
             continue
         z = baixa(CVM_HIST.format(ano)) if ano <= 2020 else None
