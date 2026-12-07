@@ -7,7 +7,8 @@ Saída: data/industria_longa.json  ->  {"gerado_em", "meses": {"AAAAMM": {"ate":
   o cadastro antigo (cad_fi.csv). Classes antigas são agrupadas: curto prazo, referenciado e dívida externa
   entram em Renda Fixa.
 - Para não contar o mesmo dinheiro duas vezes, "classes" deixa de fora os fundos de cotas (que aplicam em outros fundos);
-  "com_fic" soma todos, inclusive os de cotas (critério usado por alguns provedores, para comparação).
+  "com_fic" soma todos, inclusive os de cotas (critério usado por alguns provedores, para comparação);
+  "investidor" soma todos menos os fundos "master" (pelo nome), perto da visão da ANBIMA (dinheiro na porta de entrada).
 - Captação líquida = soma diária de aplicações menos resgates (CAPTC_DIA - RESG_DIA), sem as subclasses.
 - Meses já calculados não são refeitos, exceto os 3 mais recentes (a CVM revisa).
 """
@@ -34,7 +35,8 @@ def cadastro():
             c = so_digitos(r.get('CNPJ_FUNDO'))
             cl = ANTIGA.get((r.get('CLASSE') or '').strip().lower())
             if cl:
-                cad[c] = (cl, (r.get('FUNDO_COTAS') or '').strip().upper())
+                nm = (r.get('DENOM_SOCIAL') or '').upper()
+                cad[c] = (cl, (r.get('FUNDO_COTAS') or '').strip().upper(), 'MASTER' in nm, (r.get('FUNDO_EXCLUSIVO') or '').strip().upper() == 'S')
     except Exception as e:
         print('cadastro antigo falhou:', e)
     z = zipfile.ZipFile(io.BytesIO(baixa(CAD_175)))
@@ -43,7 +45,9 @@ def cadastro():
         for r in csv.DictReader(io.TextIOWrapper(f, encoding='latin-1'), delimiter=';'):
             cl = (r.get('Classificacao') or '').strip()
             if cl:
-                cad[so_digitos(r.get('CNPJ_Classe'))] = (cl, (r.get('Classe_Cotas') or '').strip().upper())
+                nm = (r.get('Denominacao_Social') or '').upper()
+                cad[so_digitos(r.get('CNPJ_Classe'))] = (cl, (r.get('Classe_Cotas') or '').strip().upper(), 'MASTER' in nm,
+                                                         (r.get('Exclusivo') or '').strip().upper() == 'S')
     print('cadastro:', len(cad), 'fundos')
     return cad
 
@@ -66,7 +70,7 @@ def soma_zip(z, CAD, so_mes=None):
                     c = r[ic]
                     info = visto.get(c)
                     if info is None:
-                        info = visto[c] = CAD.get(so_digitos(c), ('Sem cadastro', ''))
+                        info = visto[c] = CAD.get(so_digitos(c), ('Sem cadastro', '', False, False))
                     d = r[idt][:10]
                     am = d[:4] + d[5:7]
                     if so_mes and am != so_mes:
@@ -75,7 +79,9 @@ def soma_zip(z, CAD, so_mes=None):
                         v = float(r[icap] or 0) - float(r[ires] or 0)
                     except ValueError:
                         continue
-                    m = out.setdefault(am, {'classes': {}, 'com_fic': {}, 'ate': d})
+                    m = out.setdefault(am, {'classes': {}, 'com_fic': {}, 'investidor': {}, 'ate': d})
+                    if not info[2]:     # visão do investidor (como a ANBIMA): fundos que recebem o dinheiro do cotista, sem os "master"
+                        m['investidor'][info[0]] = m['investidor'].get(info[0], 0.0) + v
                     m['com_fic'][info[0]] = m['com_fic'].get(info[0], 0.0) + v      # todos os fundos, inclusive de cotas
                     if info[1] != 'S':
                         m['classes'][info[0]] = m['classes'].get(info[0], 0.0) + v
@@ -84,6 +90,7 @@ def soma_zip(z, CAD, so_mes=None):
     for m in out.values():
         m['classes'] = {k: round(v, 2) for k, v in m['classes'].items()}
         m['com_fic'] = {k: round(v, 2) for k, v in m['com_fic'].items()}
+        m['investidor'] = {k: round(v, 2) for k, v in m['investidor'].items()}
     return out
 
 
@@ -103,7 +110,7 @@ def main():
             a, m = a - 1, 12
     for ano in range(INICIO, hoje.year + 1):
         meses = [f'{ano}{mm:02d}' for mm in range(1, 13) if f'{ano}{mm:02d}' <= f'{hoje:%Y%m}']
-        falta = [x for x in meses if x not in H or x in recentes or 'com_fic' not in H[x]]
+        falta = [x for x in meses if x not in H or x in recentes or 'investidor' not in H[x]]
         if not falta:
             continue
         z = baixa(CVM_HIST.format(ano)) if ano <= 2020 else None
