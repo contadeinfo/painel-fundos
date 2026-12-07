@@ -1,0 +1,46 @@
+name: Reunião de portfólio
+
+on:
+  schedule:
+    - cron: '47 12 1-15 * 1-5'   # dias úteis do início do mês, 9h47 de Brasília (fecha o mês anterior e espera o boletim da ANBIMA)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reuniao
+  cancel-in-progress: false
+
+jobs:
+  reuniao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q cryptography python-pptx openpyxl lxml pillow
+      - name: Abre dados privados
+        env:
+          PAINEL_CHAVE: ${{ secrets.PAINEL_CHAVE }}
+          PRIVADO_JSON: ${{ secrets.PRIVADO_JSON }}
+        run: python scripts/privado.py abrir
+      - name: Instala o LibreOffice (PDF)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends libreoffice-impress fonts-liberation >/dev/null
+      - name: Gera
+        id: gera
+        run: bash scripts/reuniao/gera.sh
+      - name: Fecha dados privados
+        env:
+          PAINEL_CHAVE: ${{ secrets.PAINEL_CHAVE }}
+          PRIVADO_JSON: ${{ secrets.PRIVADO_JSON }}
+        run: python scripts/privado.py fechar
+      - name: Publica (só arquivos cifrados)
+        if: steps.gera.outputs.gerar == 'sim'
+        run: |
+          git config user.name  "robo-peers"
+          git config user.email "robo-peers@users.noreply.github.com"
+          git add data/p
+          git diff --cached --quiet && echo "sem mudanças" || (git commit -m "reunião $(date -u +%F)" && for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep $((i*7)); done)

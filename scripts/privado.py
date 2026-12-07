@@ -25,7 +25,7 @@ AES = AESGCM(CHAVE)
 _VIG = os.path.join(RAIZ, 'data', 'vigia.json')   # termos extras guardados cifrados (lista do vigia)
 TERMOS = [t for t in CFG.get('termos', []) + (json.load(open(_VIG, encoding='utf-8')).get('termos', []) if os.path.exists(_VIG) else []) if t]
 RX = re.compile('|'.join([re.escape(t) for t in TERMOS] + CFG.get('regex', [])), re.I)
-INTEIROS = [os.path.normpath(p) for p in CFG.get('inteiros', []) + ['data/seguranca.json', 'data/vigia.json']]   # arquivos/pastas 100% privados (glob)
+INTEIROS = [os.path.normpath(p) for p in CFG.get('inteiros', []) + ['data/seguranca.json', 'data/vigia.json', 'data/reuniao']]   # arquivos/pastas 100% privados (glob)
 
 
 def nome_bin(rel):
@@ -49,6 +49,8 @@ def arquivos():
             continue
         if rel.endswith(('.json', '.csv', '.txt', '.md', '.yml', '.py', '.html')):
             yield rel
+        elif rel.startswith(os.path.join('data', 'reuniao') + os.sep) and rel.endswith(('.pptx', '.xlsx', '.pdf')):
+            yield rel                                     # apresentação da reunião e modelo: binários 100% privados
 
 
 def inteiro(rel):
@@ -101,9 +103,9 @@ def fechar():
     for rel in sorted(arquivos()):
         p = os.path.join(RAIZ, rel)
         bruto = open(p, 'rb').read()
-        txt = bruto.decode('utf-8', 'replace')
         if inteiro(rel):
             lista.append(rel); novos[nome_bin(rel)] = cifra(rel, bruto); os.remove(p); continue
+        txt = bruto.decode('utf-8', 'replace')
         if not RX.search(txt) or rel.startswith(('scripts' + os.sep, '.github' + os.sep)):
             continue
         lista.append(rel); novos[nome_bin(rel)] = cifra(rel, bruto)
