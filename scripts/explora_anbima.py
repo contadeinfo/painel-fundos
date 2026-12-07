@@ -1,25 +1,18 @@
-import asyncio, json
-from playwright.async_api import async_playwright
-URLS = ['https://data.anbima.com.br/publicacoes/boletim-de-fundos-de-investimento',
-        'https://data.anbima.com.br/publicacoes/boletim-de-fundos-de-investimento/fundos-de-investimento-registram-saida-liquida-de-394-bilhoes-em-outubro']
-async def main():
-    async with async_playwright() as p:
-        b = await p.chromium.launch()
-        for u in URLS:
-            pg = await b.new_page()
-            reqs = []
-            pg.on('response', lambda r: reqs.append((r.status, r.request.resource_type, r.url)))
-            await pg.goto(u, wait_until='networkidle', timeout=90000)
-            await pg.wait_for_timeout(4000)
-            print('=== PAGE', u)
-            for st, t, url in reqs:
-                if t in ('xhr', 'fetch', 'document') or url.endswith(('.xlsx', '.pdf', '.csv')):
-                    print('REQ', st, t, url)
-            links = await pg.eval_on_selector_all('a', 'els => els.map(e => [e.innerText.trim().slice(0,80), e.href])')
-            for t, h in links:
-                if h and ('xlsx' in h or 'pdf' in h or 'download' in h.lower() or 'boletim' in h or 'arquivo' in h.lower() or 'anexo' in h.lower()):
-                    print('LINK', t, h)
-            txt = await pg.inner_text('body')
-            print('TEXT', txt[:3000].replace('\n', ' | '))
-        await b.close()
-asyncio.run(main())
+import json, urllib.request
+U = 'https://data-strapi.prd.anbima.com.br/api/boletim-de-fundos-de-investimentos?populate=template,template.connected_documents.file,template.publication_document.file,template.more_content&sort=template.display_date:DESC&pagination[pageSize]=40'
+H = {'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json'}
+j = json.load(urllib.request.urlopen(urllib.request.Request(U, headers=H), timeout=60))
+print('META', j.get('meta'))
+it = j['data'][0]
+print('PRIMEIRO', json.dumps(it, ensure_ascii=False)[:6000])
+def urls(o, out):
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k == 'url' and isinstance(v, str): out.append(v)
+            else: urls(v, out)
+    elif isinstance(o, list):
+        for v in o: urls(v, out)
+    return out
+for it in j['data']:
+    t = it.get('template') or it.get('attributes', {}).get('template') or {}
+    print('ITEM', json.dumps(t, ensure_ascii=False)[:160] if not isinstance(t, dict) else (t.get('title'), t.get('display_date')), urls(it, []))
