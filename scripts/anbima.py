@@ -31,7 +31,7 @@ def urls(o, out):
 
 def main():
     os.makedirs(PASTA, exist_ok=True)
-    lst = get(API + 'boletim-de-fundos-de-investimentos?populate=deep,4&sort=template.display_date:DESC&pagination[pageSize]=100')
+    lst = get(API + 'boletim-de-fundos-de-investimentos?populate=template,template.publication_document.file&sort=template.display_date:DESC&pagination[pageSize]=100')
     home = get(API + 'api-home-boletim-de-fundos-de-investimento?populate=template,template.connected_documents.file,template.more_content,template.publication_document.file')
     out = []
     for it in lst['data']:
