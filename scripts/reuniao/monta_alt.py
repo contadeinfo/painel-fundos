@@ -360,12 +360,15 @@ for i, v in enumerate(vals):
     pt = ser.points[i]
     pt.format.fill.solid()
     pt.format.fill.fore_color.rgb = POS if v >= 0 else NEG
-pt = ser.points[len(vals) - 1]
-pt.data_label.has_text_frame = True
-pt.data_label.text_frame.text = br(vals[-1], 1)
-pt.data_label.position = XL_LABEL_POSITION.OUTSIDE_END
-pt.data_label.text_frame.paragraphs[0].runs[0].font.size = Pt(8)
-pt.data_label.text_frame.paragraphs[0].runs[0].font.bold = True
+for i, v in enumerate(vals):                 # valor em cada barra; o último mês em destaque
+    ult_ = i == len(vals) - 1
+    dl_ = ser.points[i].data_label
+    dl_.has_text_frame = True
+    dl_.text_frame.text = br(v, 1)
+    dl_.position = XL_LABEL_POSITION.OUTSIDE_END
+    rr = dl_.text_frame.paragraphs[0].runs[0]
+    rr.font.size, rr.font.bold = Pt(7.5 if ult_ else 6), ult_
+    rr.font.color.rgb = INK if ult_ else GRAFITE
 neg_m = sum(1 for v in vals if v < 0)
 quadro(s, 4, 450000, 4600000, 5500000, 1560000, acento=OURO, tam=7)
 rodape(por_nome(s, 'CaixaDeTexto 3'), f'Fonte: CVM (cálculo próprio) e ANBIMA. Dados até {DATA_BR}.')
