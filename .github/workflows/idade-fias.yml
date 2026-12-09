@@ -1,0 +1,29 @@
+name: Indústria de fundos - idade dos fundos de ações
+
+on:
+  schedule:
+    - cron: '37 10 2 * *'   # dia 2 de cada mês, 7h37 de Brasília
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['scripts/idade_fias.py', '.github/workflows/idade-fias.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  idade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/idade_fias.py
+      - name: Publica
+        run: |
+          git config user.name  "robo-peers"
+          git config user.email "robo-peers@users.noreply.github.com"
+          git add data/industria_idade.json
+          git diff --cached --quiet && echo "sem mudanças" || (git commit -m "indústria idade $(date -u +%F)" && for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep $((i*7)); done)
