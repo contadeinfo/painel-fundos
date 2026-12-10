@@ -45,6 +45,12 @@ def main():
         for r in csv.DictReader(open(p, encoding='utf-8')):
             S[r['cnpj']].append((r['data'], float(r['cota']), float(r['pl']), float(r['capt'] or 0), float(r['resg'] or 0)))
 
+    for o in cfg.get('cotas_oficiais', []):   # cotas oficiais valem sobre a CVM (dias que faltam ou vieram diferentes)
+        L = [x for x in S.get(REFF, []) if x[0] != o[0]]
+        if L or REFF in S:
+            pl = o[2] if len(o) > 2 else max((x for x in L if x[0] < o[0]), default=(None, 0, 0))[2]
+            S[REFF] = L + [(o[0], float(o[1]), float(pl), 0.0, 0.0)]
+
     def em(L, d):
         v = None
         for x in sorted(L):

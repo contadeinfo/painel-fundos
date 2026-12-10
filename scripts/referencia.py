@@ -132,6 +132,18 @@ def main():
             print('aviso CVM', a, e)
     if not dias:
         print('sem dados'); return
+    # cotas oficiais (lâmina/Economática) para dias que a CVM não tem ou publicou diferente; ficam na configuração cifrada
+    ofi = jl(os.path.join(RAIZ, 'data', 'reuniao', 'config.json'), {}).get('cotas_oficiais', [])
+    if ofi:
+        por_dia = {x[0]: list(x) for x in dias}
+        for o in ofi:
+            d, q, pl = o[0], o[1], (o[2] if len(o) > 2 else None)
+            ant = max((x for x in por_dia if x < d), default=None)
+            base = por_dia.get(d) or [d, None, None, '0', '0', por_dia[ant][5] if ant else None]
+            base[1] = str(q); base[2] = str(pl) if pl is not None else (base[2] or (por_dia[ant][2] if ant else None))
+            por_dia[d] = base
+        dias = [tuple(por_dia[d]) for d in sorted(por_dia)]
+        print('cotas oficiais aplicadas:', len(ofi))
     dias.sort()
     mes = {}
     for d, q, pl, cap, res, cot in dias:
