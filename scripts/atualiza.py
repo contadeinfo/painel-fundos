@@ -121,6 +121,25 @@ def le_cache():
     return S
 
 
+def aplica_oficiais(S):
+    """Cotas oficiais (lâmina/Economática) do fundo de referência valem sobre a CVM nos dias que faltam ou vieram diferentes.
+    Ficam na configuração cifrada (só existe depois de 'privado.py abrir')."""
+    try:
+        cfg = json.load(open(os.path.join(RAIZ, 'data', 'reuniao', 'config.json'), encoding='utf-8'))
+        ref = so_digitos(json.load(open(os.path.join(RAIZ, 'alertas.json'), encoding='utf-8')).get('fundo_referencia'))
+    except Exception:
+        return
+    L = S.get(ref)
+    if not ref or L is None:
+        return
+    for o in cfg.get('cotas_oficiais', []):
+        d = o[0]
+        ant = max((x for x in L if x < d), default=None)
+        base = L.get(d) or (None, L[ant][1] if ant else None, 0, 0, L[ant][4] if ant else None)
+        L[d] = (float(o[1]), float(o[2]) if len(o) > 2 and o[2] else base[1], base[2], base[3], base[4])
+    print('cotas oficiais aplicadas:', len(cfg.get('cotas_oficiais', [])))
+
+
 def menos_meses(d, n):
     a, m = d.year, d.month - n
     while m <= 0:
@@ -210,6 +229,7 @@ def main():
     print('Baixando informe diário da CVM…')
     atualiza_cache(alvo, hoje)
     S = le_cache()
+    aplica_oficiais(S)
 
     # data de referência: a última data com cota para a maioria dos fundos (evita dia parcial)
     ult = sorted(max(map(dt.date.fromisoformat, s)) for s in S.values() if s)
